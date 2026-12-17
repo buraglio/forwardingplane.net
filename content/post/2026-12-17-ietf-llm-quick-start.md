@@ -3,7 +3,7 @@ title: "ietf-llm - a quick start for Claude and Codex"
 date: 2026-12-17
 author: Nick Buraglio
 layout: post
-draft: true
+draft: false
 categories:
     - ietf
     - llm

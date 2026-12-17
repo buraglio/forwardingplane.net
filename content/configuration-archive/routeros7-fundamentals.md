@@ -240,6 +240,7 @@ RouterOS does not use Unix-style pipes. Filtering is done with `where` clauses a
 
 ```
 /export                              # export entire config
+/export show-sensitive               # include passwords, keys, etc.
 /export compact                      # minimal (no defaults) — most common
 /export verbose                      # include all defaults
 /export file=backup                  # save to router filesystem as backup.rsc

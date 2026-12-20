@@ -220,7 +220,7 @@ One side benefit is that a Cloudflare MX in front of an IPv4-only provider like 
 
 ---
 
-For me, Google is still the clear winner, with the same "if the product is free, you're the product" caveat. Proton and Fastmail remain a close tie for second. Fastmail's Family plan at $132/year makes it the one I'd test first. Faivelo is interesting on price, but it's too new, and too vague about who runs it and how it handles data, for me to move a primary domain onto.
+For me, Google is still the clear winner, with the same "if the product is free, you're the product" caveat. Proton and Fastmail remain a close tie for second. Fastmail's Family plan at $132/year makes it the one I'd test first. Faivelo is interesting on price. It is a fairly new service, however, and I'd really like more information on the company background, ownership, and data privacy and curation.
 
 _Last updated: December 20th, 2026. Added Faivelo, refreshed pricing for all providers, re-tested IPv6 on MX hosts, and corrected iCloud IPv6 and custom-domain details._
 

@@ -45,7 +45,7 @@ I still have no desire to do it again.
 
 ---
 
-My worconcerns remain: I'll miss something I truly need. I'll have a miserable time untangling everything I use "Login with Google" for (I believe I have sorted this as a non-issue). And my data keeps getting mined for ads and, increasingly, AI. I like privacy, and I did move one of my domains to Proton for about 8 months a few years ago.
+My concerns remain largely unchanged: I'll miss something I truly need. I'll have a miserable time untangling everything I use "Login with Google" for (I believe I have sorted this as a non-issue). And my data keeps getting mined for ads and, increasingly, AI. I like privacy, and I did move one of my domains to Proton for about 8 months a few years ago.
 
 This isn't comprehensive, prices and limits change, and I make mistakes, so check the vendor pages before you buy. Everything below was checked in December 2026, and I've said so where I couldn't confirm something.
 

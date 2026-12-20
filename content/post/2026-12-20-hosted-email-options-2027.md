@@ -16,7 +16,7 @@ tags:
 
 Last year I [wrote up](/2025/12/26/hosted-email-options-2026/) the hosted email options I'd consider for a personal domain. This is the 2027 refresh. I went back to every vendor's own pricing page, re-tested IPv6 on each MX with `dig`, and added one new option: [Faivelo](https://faivelo.com/compare).
 
-My own mail is still at Google, and has been since early 2005. I was an early "Google Apps for Your Domain" tester, at my favorite price: $0. I look at the alternatives every year and keep ending up right back there.
+My own mail is still at Google, and has been since early 2005. As I said in the first post, I was an early "Google Apps for Your Domain" tester, at my favorite price: $0. I look at the alternatives every year and keep ending up right back there. I came pretty close to moving to proton last year even paying for a year of the family service but never moved my primary domain over. My requirements have not changed:
 
 ### Must do:
 
@@ -41,11 +41,11 @@ My own mail is still at Google, and has been since early 2005. I was an early "G
 
 - Self Hosting.
 
-I've tasted that pain and simply have no desire to do it again.
+I still have no desire to do it again.
 
 ---
 
-My worries haven't changed. I'll miss something I truly need. I'll have a miserable time untangling everything I use "Login with Google" for. And my data keeps getting mined for ads and, increasingly, AI. I like privacy, and I did move one of my domains to Proton for about 8 months a few years ago.
+My worconcerns remain: I'll miss something I truly need. I'll have a miserable time untangling everything I use "Login with Google" for (I believe I have sorted this as a non-issue). And my data keeps getting mined for ads and, increasingly, AI. I like privacy, and I did move one of my domains to Proton for about 8 months a few years ago.
 
 This isn't comprehensive, prices and limits change, and I make mistakes, so check the vendor pages before you buy. Everything below was checked in December 2026, and I've said so where I couldn't confirm something.
 
@@ -70,7 +70,7 @@ This isn't comprehensive, prices and limits change, and I make mistakes, so chec
 - **Fastmail's lineup looks different from what I wrote.** Last year I listed "Standard/Professional at $50–$120/user/year". There are now Individual, Duo and Family plans alongside the per-user Business plans.
 - **I got iCloud IPv6 wrong last year.** I called its MX dual-stack. It has no AAAA records.
 - **Microsoft 365 Family changed twice.** It went to $129.99/year with Copilot bundled in 2025. Then, for new subscriptions from 8 October 2026, OneDrive became **2 TB shared across up to six people** instead of 1 TB each. Older subscriptions keep 1 TB per person until their first renewal on or after 2 May 2027.
-- **Cloudflare has Email Sending now.** It's been in public beta since 16 April 2026, so "Cloudflare can't send" needs a footnote. It works on Workers Free and Paid, but Free can only send to your verified destination addresses.
+- **Cloudflare has [Email Sending](https://developers.cloudflare.com/email-service/) now.** It's been in public beta since 16 April 2026, so "Cloudflare can't send" needs a footnote. It works on Workers Free and Paid, but Free can only send to your verified destination addresses.
 - **Google Workspace is $7/user/month** on an annual commitment.
 
 ---
@@ -197,6 +197,12 @@ The patterns haven't changed:
 - **Forwarding into Gmail, Outlook, Proton, or Fastmail.** Cloudflare handles MX and routes addresses. The real mailbox handles spam and sending.
 - **Alias and catch-all front end.** Many addresses forward into one or a few real mailboxes.
 - **Not a replacement for a real host.** You still need storage, search, calendar and sending somewhere else.
+
+### One to watch: Cloudflare Email Sending
+
+Cloudflare's [Email Sending](https://developers.cloudflare.com/email-service/) is a service of interest. It's in public beta (since 16 April 2026) and is the missing outbound half of Email Routing. You add a domain, Cloudflare sets up SPF, DKIM and DMARC, and you send through a Workers binding, a REST API or SMTP. Workers Paid includes 3,000 emails a month and charges [$0.35 per 1,000](https://developers.cloudflare.com/email-service/platform/pricing/) after that. On Workers Free you can only send to your own verified destination addresses.
+
+It's aimed at application mail, not personal mailboxes. It has no inbox, and there's no published daily quota (new accounts start with a "conservative" one), and I found no independent deliverability data and nothing on IPv6 for outbound. See the [limits page](https://developers.cloudflare.com/email-service/platform/limits/). Pricing and limits may change before it leaves beta. **I haven't tested Email Sending at all.** Everything here comes from reading Cloudflare's public docs and blog, so treat it as unverified until someone (possibly me) sends real mail through it. Still, Routing plus Sending is the first time Cloudflare covers both directions of a domain's mail, so I'm keeping an eye on it.
 
 One side benefit is that a Cloudflare MX in front of an IPv4-only provider like Proton or Fastmail gives senders an IPv6-reachable target.
 
